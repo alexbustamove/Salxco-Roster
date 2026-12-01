@@ -7,6 +7,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { lifestyleMediaItems } from "../data/lifestyleMedia";
 import { partnershipItems } from "../data/partnerships";
 import { AnimatedThemeLogo } from "./AnimatedThemeLogo";
+import { ContactActions } from "./ContactActions";
 import { HighlightVideoBanner } from "./HighlightVideoBanner";
 import { LoopingShowcaseGallery } from "./LoopingShowcaseGallery";
 import { SectionTitleTicker } from "./SectionTitleTicker";
@@ -91,6 +92,7 @@ export function ShowcaseHomeExperience({
           <header className="instagram-home-header highlight-video-nav">
             <h1 id="showcase-home-title" className="sr-only">MGMT NATION and SALXCO</h1>
             <AnimatedThemeLogo className="highlight-video-nav-logo" animated={false} />
+            <ContactActions />
           </header>
           <HighlightVideoBanner />
           <SectionTitleTicker
@@ -102,6 +104,7 @@ export function ShowcaseHomeExperience({
         </>
       ) : (
         <header className="instagram-home-header">
+          <ContactActions />
           <section className="intro instagram-home-intro" aria-labelledby="showcase-home-title">
             <h1 id="showcase-home-title" className="sr-only">MGMT NATION and SALXCO</h1>
             <AnimatedThemeLogo className="intro-theme-logo" />

@@ -29,7 +29,9 @@ const splitIntoRows = (items: LoopItem[]) => [
   items.filter((_, index) => index % 2 === 1),
 ];
 
-const brandRows = splitIntoRows(partnershipItems.slice(0, 24));
+// Keep the 24 partnerships that were already live and include the latest
+// Dropbox additions without displacing any existing cards.
+const brandRows = splitIntoRows(partnershipItems.slice(0, 39));
 const magazineRows = splitIntoRows(lifestyleMediaItems);
 const accoladeRows = splitIntoRows(
   accoladeItems.map((item) => ({ ...item, href: item.image })),
@@ -135,11 +137,7 @@ function LoopingShowcaseRow({
   const [isMobileLayout, setIsMobileLayout] = useState(true);
   const [isMotionVisible, setIsMotionVisible] = useState(false);
   const [shouldLoadImages, setShouldLoadImages] = useState(false);
-  const [displayItems, setDisplayItems] = useState(items);
-
-  useEffect(() => {
-    setDisplayItems(shuffleWithoutAdjacentArtists(items));
-  }, [items]);
+  const [displayItems] = useState(() => shuffleWithoutAdjacentArtists(items));
 
   useLayoutEffect(() => {
     const mediaQuery = window.matchMedia("(max-width: 640px)");
@@ -155,8 +153,8 @@ function LoopingShowcaseRow({
     if (!row) return;
 
     if (!("IntersectionObserver" in window)) {
-      setShouldLoadImages(true);
-      return;
+      const timer = globalThis.setTimeout(() => setShouldLoadImages(true), 0);
+      return () => globalThis.clearTimeout(timer);
     }
 
     const observer = new IntersectionObserver(
@@ -175,8 +173,8 @@ function LoopingShowcaseRow({
   useEffect(() => {
     const row = rowRef.current;
     if (!row || !("IntersectionObserver" in window)) {
-      setIsMotionVisible(true);
-      return;
+      const timer = globalThis.setTimeout(() => setIsMotionVisible(true), 0);
+      return () => globalThis.clearTimeout(timer);
     }
 
     const observer = new IntersectionObserver(
@@ -421,6 +419,10 @@ function LoopingShowcaseRow({
                   groupIndex === activeLoopCopy
                   && itemIndex < 6
                 );
+                const usesContainedImage = category === "brand" && (
+                  item.id === "dropbox-playboi-carti-complexcon"
+                  || item.id === "dropbox-brandy-phases"
+                );
                 const imageSizes = category === "magazine"
                   ? "(max-width: 640px) 44vw, (max-width: 1536px) 16vw, 250px"
                   : "(max-width: 640px) 42vw, (max-width: 1536px) 19vw, 292px";
@@ -459,7 +461,7 @@ function LoopingShowcaseRow({
 
                 return (
                   <a
-                    className="showcase-loop-card"
+                    className={`showcase-loop-card${usesContainedImage ? " showcase-loop-card-contain" : ""}`}
                     href={item.href}
                     target={category === "magazine" ? undefined : "_blank"}
                     rel={category === "magazine" ? undefined : "noreferrer"}

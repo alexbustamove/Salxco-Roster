@@ -7,6 +7,96 @@ export type PartnershipItem = {
 
 export const partnershipItems: PartnershipItem[] = [
   {
+    "id": "dropbox-brandy-coca-cola",
+    "title": "Brandy — Coca-Cola",
+    "href": "https://www.essence.com/essencefestival2026/",
+    "image": "/partnerships/brandy-coca-cola.jpg"
+  },
+  {
+    "id": "dropbox-brandy-phases",
+    "title": "Brandy — Phases",
+    "href": "https://harlequin.com/products/phases",
+    "image": "/partnerships/brandy-phases-v2.jpg"
+  },
+  {
+    "id": "dropbox-brandy-the-front-room",
+    "title": "Brandy — The Front Room",
+    "href": "https://a24films.com/films/the-front-room",
+    "image": "/partnerships/brandy-the-front-room.jpg"
+  },
+  {
+    "id": "dropbox-chxrry-mowalajordan",
+    "title": "CHXRRY x MowalaJordan",
+    "href": "https://hypebeast.com/2026/9/somethings-off-and-thats-the-point-mowalola-brings-her-unapologetic-vision-to-jordan-brand",
+    "image": "/partnerships/chxrry-x-mowalajordan.jpg"
+  },
+  {
+    "id": "dropbox-french-montana-madden-27",
+    "title": "French Montana — Madden 27",
+    "href": "https://www.ea.com/sports/news/madden-27-soundtrack",
+    "image": "/partnerships/french-montana-madden-27.jpg"
+  },
+  {
+    "id": "dropbox-french-montana-nba-2k27",
+    "title": "French Montana — NBA 2K27",
+    "href": "https://www.nme.com/news/gaming-news/nba-2k27-launch-soundtrack-esdeekid-sombr-aap-rocky-3962083",
+    "image": "/partnerships/french-montana-nba-2k27.jpg"
+  },
+  {
+    "id": "dropbox-metro-boomin-true-religion-jeans",
+    "title": "Metro Boomin — True Religion Jeans",
+    "href": "https://www.mensjournal.com/style/metro-boomin-true-religion-holiday-campaign-interview",
+    "image": "/partnerships/metro-boomin-true-religion-jeans.jpg"
+  },
+  {
+    "id": "dropbox-playboi-carti-complexcon",
+    "title": "Playboi Carti — ComplexCon",
+    "href": "https://www.complexcon.com/",
+    "image": "/partnerships/playboi-carti-complexcon-v2.jpg"
+  },
+  {
+    "id": "dropbox-playboi-carti-mitchell-and-ness",
+    "title": "Playboi Carti — Mitchell & Ness",
+    "href": "https://www.complex.com/style/a/backwoodsaltar/playboi-carti-mitchell-ness-nba-complexcon-2026-jerseys",
+    "image": "/partnerships/playboi-carti-mitchell-and-ness.jpg"
+  },
+  {
+    "id": "dropbox-salxco-fifa-tukoh-taka",
+    "title": "SALXCO x FIFA — Tukoh Taka",
+    "href": "https://www.youtube.com/watch?v=tJPjPLiR-Uo",
+    "image": "/partnerships/salxco-x-fifa-tukoh-taka.jpg"
+  },
+  {
+    "id": "dropbox-salxco-fifa-world-cup-2026-soundtrack",
+    "title": "SALXCO x FIFA — World Cup 2026 Soundtrack",
+    "href": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
+    "image": "/partnerships/salxco-x-fifa-world-cup-2026-soundtrack.webp"
+  },
+  {
+    "id": "dropbox-the-weeknd-hurry-up-tomorrow",
+    "title": "The Weeknd — Hurry Up Tomorrow",
+    "href": "https://www.theweeknd.com/hutmovie/",
+    "image": "/partnerships/the-weeknd-hurry-up-tomorrow.jpg"
+  },
+  {
+    "id": "dropbox-the-weeknd-esco",
+    "title": "The Weeknd x ESCO",
+    "href": "https://ma.to/event/the-weeknd-after-hours-pop-up-2026-10-29",
+    "image": "/partnerships/the-weeknd-x-esco.jpg"
+  },
+  {
+    "id": "dropbox-xo-bearbrick-audio",
+    "title": "XO x Bearbrick Audio",
+    "href": "https://bearbrick.audio/products/xo-edition",
+    "image": "/partnerships/xo-x-bearbrick-audio.jpg"
+  },
+  {
+    "id": "dropbox-xo-psg-2026",
+    "title": "XO x PSG 2026",
+    "href": "https://www.psg.fr/en/content/psg-x-xo-the-full-collection-unveiled-paris-saint-germain-2026-2027",
+    "image": "/partnerships/xo-x-psg-2026.jpg"
+  },
+  {
     "id": "1334",
     "title": "FM_KNICKS",
     "href": "https://www.complex.com/style/a/tracewilliamcowen/french-montana-max-b-pelle-pelle-knicks",

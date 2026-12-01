@@ -7,6 +7,12 @@ export type LifestyleMediaItem = {
 
 export const lifestyleMediaItems: LifestyleMediaItem[] = [
   {
+    "id": "rema-antidote-magazine",
+    "title": "Rema - Antidote Magazine",
+    "href": "/media/rema-antidote-magazine.jpg",
+    "image": "/media/rema-antidote-magazine.jpg"
+  },
+  {
     "id": "austin-millz-equate",
     "title": "Austin Millz - Equate",
     "href": "/media/austin-millz-equate.jpg",
