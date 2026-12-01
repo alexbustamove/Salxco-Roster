@@ -7,6 +7,18 @@ export type PartnershipItem = {
 
 export const partnershipItems: PartnershipItem[] = [
   {
+    "id": "dropbox-brandy-christmas-everyday",
+    "title": "Brandy — Christmas Everyday",
+    "href": "https://www.shop.mylifetime.com/movies/christmas-everyday-married-and-bright",
+    "image": "/partnerships/brandy-christmas-everyday.jpg"
+  },
+  {
+    "id": "dropbox-brandy-best-christmas-ever",
+    "title": "Brandy — Best. Christmas. Ever!",
+    "href": "https://www.netflix.com/tudum/articles/best-christmas-ever-cast-release-date-photos",
+    "image": "/partnerships/brandy-best-christmas-ever.jpg"
+  },
+  {
     "id": "dropbox-brandy-coca-cola",
     "title": "Brandy — Coca-Cola",
     "href": "https://www.essence.com/essencefestival2026/",

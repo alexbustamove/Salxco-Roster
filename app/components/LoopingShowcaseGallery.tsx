@@ -31,7 +31,7 @@ const splitIntoRows = (items: LoopItem[]) => [
 
 // Keep the 24 partnerships that were already live and include the latest
 // Dropbox additions without displacing any existing cards.
-const brandRows = splitIntoRows(partnershipItems.slice(0, 39));
+const brandRows = splitIntoRows(partnershipItems.slice(0, 41));
 const magazineRows = splitIntoRows(lifestyleMediaItems);
 const accoladeRows = splitIntoRows(
   accoladeItems.map((item) => ({ ...item, href: item.image })),
