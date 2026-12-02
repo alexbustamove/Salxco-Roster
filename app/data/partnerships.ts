@@ -10,7 +10,7 @@ export const partnershipItems: PartnershipItem[] = [
     "id": "dropbox-doe-boy-apple",
     "title": "Doe Boy x Apple",
     "href": "https://hiphopsince1987.com/2024/music/doe-boy-way-too-long-scores-major-new-apple-commercial/",
-    "image": "/partnerships/doe-boy-x-apple.png"
+    "image": "/partnerships/doe-boy-x-apple.jpg"
   },
   {
     "id": "dropbox-french-montana-canada-dry",
