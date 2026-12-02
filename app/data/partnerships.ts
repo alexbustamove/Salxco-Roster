@@ -247,12 +247,6 @@ export const partnershipItems: PartnershipItem[] = [
     "image": "https://salxco.com/wp-content/uploads/2025/04/2025-NUTRL-1-650x650.jpg"
   },
   {
-    "id": "736",
-    "title": "2025 – URBAN DECAY",
-    "href": "https://www.facebook.com/reel/2442570252748005",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2025-URBAN-DECAY-1-650x650.jpg"
-  },
-  {
     "id": "833",
     "title": "2024 – APPLE (TW)",
     "href": "https://www.apple.com/newsroom/2024/11/apple-debuts-the-weeknds-immersive-music-experience-for-apple-vision-pro/",
@@ -373,12 +367,6 @@ export const partnershipItems: PartnershipItem[] = [
     "image": "https://salxco.com/wp-content/uploads/2025/05/BINANCE-1-650x650.jpg"
   },
   {
-    "id": "831",
-    "title": "2024 – CODIGO",
-    "href": "https://codigo1530.com/en-us/",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2024-CODIGO-650x650.jpg"
-  },
-  {
     "id": "761",
     "title": "2024 – ANCHORBALL",
     "href": "https://www.instagram.com/reel/DB4Hq-OOBsd/",
@@ -435,7 +423,7 @@ export const partnershipItems: PartnershipItem[] = [
   {
     "id": "770",
     "title": "2023 – ROBLOX (SHM)",
-    "href": "https://www.roblox.com/games/12498843001/DJS-World-Swedish-House-Mafia-Music-Experience",
+    "href": "https://edm.com/events/swedish-house-mafia-interactive-music-gaming-experience-roblox/",
     "image": "https://salxco.com/wp-content/uploads/2025/04/2023-ROBLOX-SHM-1-650x650.jpg"
   },
   {
@@ -607,12 +595,6 @@ export const partnershipItems: PartnershipItem[] = [
     "image": "https://salxco.com/wp-content/uploads/2025/04/2021-KILLIAN-1-650x650.jpg"
   },
   {
-    "id": "808",
-    "title": "2021 – KETTLE ONE",
-    "href": "https://www.tmz.com/2021/06/25/doja-cat-album-release-party-planet-her-hollywood/",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2021-KETTLE-ONE-1-650x650.jpg"
-  },
-  {
     "id": "809",
     "title": "2021 – IKEA",
     "href": "https://www.bloomberg.com/news/articles/2022-09-09/ikea-s-swedish-house-mafia-furniture-collection-is-monotone-but-not-boring",
@@ -653,12 +635,6 @@ export const partnershipItems: PartnershipItem[] = [
     "title": "2020 – BAPE",
     "href": "https://www.papermag.com/weeknd-bape-capsule",
     "image": "https://salxco.com/wp-content/uploads/2025/04/2020-BAPE-650x650.jpg"
-  },
-  {
-    "id": "1157",
-    "title": "TW – GC",
-    "href": "https://www.globalcitizen.org/en/content/the-weeknd-activism-advocacy/",
-    "image": "https://salxco.com/wp-content/uploads/2025/05/TW-GC-650x650.jpg"
   },
   {
     "id": "816",
