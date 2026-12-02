@@ -24,6 +24,7 @@ export const accoladeItems: AccoladeItem[] = [
   { id: "metro-boomin-billboard", title: "Metro Boomin — Billboard", image: "/accolades/Metro Boomin - Billboard 1.jpg" },
   { id: "metro-boomin-bbma-2023", title: "Metro Boomin — BBMA 2023", image: "/accolades/Metro Boomin - BBMA 2023.jpg" },
   { id: "metro-boomin-key-to-the-city", title: "Metro Boomin — Key to the City", image: "/accolades/Metro Boomn - Key to the City.jpg" },
+  { id: "nicki-minaj-vma-2022", title: "Nicki Minaj — VMA 2022", image: "/accolades/Nicki Minaj - VMA 2022.jpg" },
   { id: "nicki-minaj-vma-2021", title: "Nicki Minaj — VMA 2021", image: "/accolades/Nicki Minaj - VMA 2021.jpg" },
   { id: "rex-kudo-bmi-2026", title: "Rex Kudo — BMI 2026", image: "/accolades/Rex Kudo - BMI 2026.jpg" },
   { id: "shenseea-dancehall-awards", title: "Shenseea — Dancehall Awards", image: "/accolades/Shenseea - Dancehall Awards.jpg" },

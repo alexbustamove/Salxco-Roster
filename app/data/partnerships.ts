@@ -525,7 +525,7 @@ export const partnershipItems: PartnershipItem[] = [
   {
     "id": "825",
     "title": "2022 – NFL",
-    "href": "https://www.aol.com/brandy-pays-homage-whitney-houston-174131506.html#!",
+    "href": "https://thegrio.com/2022/01/31/brandy-homage-whitney-houston-national-anthem-nfc-championship/",
     "image": "https://salxco.com/wp-content/uploads/2025/04/2022-NFL-650x650.jpg"
   },
   {
@@ -573,7 +573,7 @@ export const partnershipItems: PartnershipItem[] = [
   {
     "id": "800",
     "title": "2022 – DOLBY ATMOS",
-    "href": "https://www.dolby.com/experience/the-weeknd/",
+    "href": "https://www.youtube.com/watch?v=xDJmlyHs37c",
     "image": "https://salxco.com/wp-content/uploads/2025/04/2022-DOLBY-ATMOS-1-650x650.jpg"
   },
   {
