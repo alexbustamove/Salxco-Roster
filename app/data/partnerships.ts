@@ -253,12 +253,6 @@ export const partnershipItems: PartnershipItem[] = [
     "image": "https://salxco.com/wp-content/uploads/2025/04/2025-URBAN-DECAY-1-650x650.jpg"
   },
   {
-    "id": "740",
-    "title": "2025 – CELSIUS",
-    "href": "https://newyorkstyleguide.com/the-celsius-padel-classic-2024-celebrity/",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2025-CELSIUS-1-650x650.jpg"
-  },
-  {
     "id": "833",
     "title": "2024 – APPLE (TW)",
     "href": "https://www.apple.com/newsroom/2024/11/apple-debuts-the-weeknds-immersive-music-experience-for-apple-vision-pro/",
@@ -299,12 +293,6 @@ export const partnershipItems: PartnershipItem[] = [
     "title": "2024 – ZERO COMICS",
     "href": "https://www.billboard.com/music/rb-hip-hop/metro-boomin-metroverse-comic-book-series-1235707171/",
     "image": "https://salxco.com/wp-content/uploads/2025/04/2024-ZERO-COMICS-1-650x650.jpg"
-  },
-  {
-    "id": "1158",
-    "title": "TW – LAFD",
-    "href": "https://www.rollingstone.com/music/music-news/the-weeknd-la-fire-relief-donation-1235239763/",
-    "image": "https://salxco.com/wp-content/uploads/2025/05/TW-LAFD-650x650.jpg"
   },
   {
     "id": "746",
@@ -355,12 +343,6 @@ export const partnershipItems: PartnershipItem[] = [
     "image": "https://salxco.com/wp-content/uploads/2025/04/2024-JBL-TWO-FRIENDS-1-650x650.jpg"
   },
   {
-    "id": "828",
-    "title": "2024 – BETTER HELP",
-    "href": "https://www.instagram.com/beberexha/reel/C2aXEG-PG63/?hl=en",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2024-BETTER-HELP-650x650.jpg"
-  },
-  {
     "id": "826",
     "title": "2024 – ALPINE",
     "href": "https://media.alpinecars.com/amazon-music-and-nav-reveal-new-on-my-way-2-rexdale-custom-helmet-for-bwt-alpine-f1-team-driver-pierre-gasly-at-this-weeks-canadian-gp/",
@@ -371,18 +353,6 @@ export const partnershipItems: PartnershipItem[] = [
     "title": "2024 – DISNEY PRINCESS",
     "href": "https://www.essence.com/celebrity/exclusive-brandy-cinderella-descendants-rise-of-red/",
     "image": "https://salxco.com/wp-content/uploads/2025/04/2024-DISNEY-PRINCESS-1-650x650.jpg"
-  },
-  {
-    "id": "756",
-    "title": "2024 – CHARLOTTE TILBURY",
-    "href": "https://www.instagram.com/alex_rutkovskiy/reel/DBl2-KrR5XI/",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2024-CHARLOTTE-TILBURY-1-650x650.jpg"
-  },
-  {
-    "id": "757",
-    "title": "2024 – CELSIUS",
-    "href": "https://www.instagram.com/p/DImVl_lz2-A/",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2024-CELSIUS-1-650x650.jpg"
   },
   {
     "id": "758",
@@ -421,12 +391,6 @@ export const partnershipItems: PartnershipItem[] = [
     "image": "https://salxco.com/wp-content/uploads/2025/04/2024-AXE-1-650x650.jpg"
   },
   {
-    "id": "1161",
-    "title": "WFP – TW",
-    "href": "https://www.wfp.org/theweeknd",
-    "image": "https://salxco.com/wp-content/uploads/2025/05/WFP-TW-650x650.jpg"
-  },
-  {
     "id": "762",
     "title": "2023 – WENDY’S",
     "href": "https://www.tiktok.com/@billboard/video/7239782507372186923",
@@ -463,18 +427,6 @@ export const partnershipItems: PartnershipItem[] = [
     "image": "https://salxco.com/wp-content/uploads/2025/04/2023-SONIC-1-650x650.jpg"
   },
   {
-    "id": "1153",
-    "title": "FM – POP",
-    "href": "https://www.tmz.com/2022/10/22/french-montana-pencils-of-promise-gala-innovator-award-healthcare-africa/",
-    "image": "https://salxco.com/wp-content/uploads/2025/05/FM-POP-650x650.jpg"
-  },
-  {
-    "id": "767",
-    "title": "2023 – SMIRNOFF (TWO FRIENDS)",
-    "href": "https://salxco.com/2023-smirnoff-two-friends-2/",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2023-SMIRNOFF-TWO-FRIENDS-1-650x650.jpg"
-  },
-  {
     "id": "772",
     "title": "2023 – PSG",
     "href": "https://en.psg.fr/teams/club/content/paris-saint-germain-and-xo-records-team-up",
@@ -485,18 +437,6 @@ export const partnershipItems: PartnershipItem[] = [
     "title": "2023 – ROBLOX (SHM)",
     "href": "https://www.roblox.com/games/12498843001/DJS-World-Swedish-House-Mafia-Music-Experience",
     "image": "https://salxco.com/wp-content/uploads/2025/04/2023-ROBLOX-SHM-1-650x650.jpg"
-  },
-  {
-    "id": "773",
-    "title": "2023 – PELOTON",
-    "href": "https://www.instagram.com/p/DGCNwR-uKYc/",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2023-PELOTON-1-650x650.jpg"
-  },
-  {
-    "id": "780",
-    "title": "2023 – JD SPORTS (METRO)",
-    "href": "https://www.instagram.com/reel/Cyn4odZqvSk/",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2023-JD-SPORTS-METRO-1-650x650.jpg"
   },
   {
     "id": "774",
@@ -529,12 +469,6 @@ export const partnershipItems: PartnershipItem[] = [
     "image": "https://salxco.com/wp-content/uploads/2025/04/2023-JOHNNIE-WALKER-x-DON-JULIO-1-650x650.jpg"
   },
   {
-    "id": "781",
-    "title": "2023 – JD SPORTS (ELY)",
-    "href": "https://www.instagram.com/jdsportsus/p/CyHGVonqfnk/?img_index=1",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2023-JD-SPORTS-ELY-1-650x650.jpg"
-  },
-  {
     "id": "782",
     "title": "2023 – JACK DANIELS",
     "href": "https://www.businesswire.com/news/home/20231010086322/en/Jack-Daniels-and-Metro-Boomin-Partner-for-Exclusive-Performances-in-Austin-Las-Vegas-and-Historic-Label-T-shirt-Redesign",
@@ -547,12 +481,6 @@ export const partnershipItems: PartnershipItem[] = [
     "image": "https://salxco.com/wp-content/uploads/2025/04/2023-FORTNITE-METRO-1-650x650.jpg"
   },
   {
-    "id": "784",
-    "title": "2023 – CASAMIGOS",
-    "href": "https://www.casamigos.com/en-us/house-of-friends/bebe-rexha-album-launch",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2023-CASAMIGOS-1-650x650.jpg"
-  },
-  {
     "id": "824",
     "title": "2023 – SKECHERS (DOJA)",
     "href": "https://hypebae.com/2023/4/doja-cat-skechers-uno-sneakers-campaign-music-interview",
@@ -563,12 +491,6 @@ export const partnershipItems: PartnershipItem[] = [
     "title": "2023 – CAPTAIN MORGAN",
     "href": "https://www.ispot.tv/ad/527l/captain-morgan-follow-the-captain-featuring-amin-bebe-rexha",
     "image": "https://salxco.com/wp-content/uploads/2025/04/2023-CAPTAIN-MORGAN-1-650x650.jpg"
-  },
-  {
-    "id": "777",
-    "title": "2023 – LOVESAC (BELLY)",
-    "href": "https://www.instagram.com/belly/reel/CregzIqhDrg/",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2023-LOVESAC-BELLY-1-650x650.jpg"
   },
   {
     "id": "830",
@@ -601,22 +523,10 @@ export const partnershipItems: PartnershipItem[] = [
     "image": "https://salxco.com/wp-content/uploads/2025/04/2022-ROOTS-1-650x650.jpg"
   },
   {
-    "id": "1154",
-    "title": "GAFL-",
-    "href": "https://www.globalcitizen.org/en/enquiries/press/2020/xo-records-ceo-wassim-sal-slaiby-collaboration-global-citizen-la/",
-    "image": "https://salxco.com/wp-content/uploads/2025/05/GAFL--650x650.jpg"
-  },
-  {
     "id": "825",
     "title": "2022 – NFL",
     "href": "https://www.aol.com/brandy-pays-homage-whitney-houston-174131506.html#!",
     "image": "https://salxco.com/wp-content/uploads/2025/04/2022-NFL-650x650.jpg"
-  },
-  {
-    "id": "788",
-    "title": "2022 – URBAN OUTFITTERS",
-    "href": "https://www.urbanoutfitters.com/uo-community-austin-polaroid",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2022-URBAN-OUTFITTERS-1-650x650.jpg"
   },
   {
     "id": "793",
@@ -637,28 +547,10 @@ export const partnershipItems: PartnershipItem[] = [
     "image": "https://salxco.com/wp-content/uploads/2025/04/2023-ABSOLUT-SHM-650x650.jpg"
   },
   {
-    "id": "1176",
-    "title": "BB – SAL",
-    "href": "https://www.yahoo.com/video/brandy-vivica-fox-rima-fakih-000024869.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAADqSfCNSDCvVAKnHr9xKhIx9ljNorQFj9TV3n1Rh-P5eTiGRAkW4j5G2e5ZrSmY1WHaqYVN9s8kL2DVEGAARKb-9uaBJQQSr26JWwYQJgDBxvssNxxxZ7g8DP5dWJJxgIPoHA5EQfOX-4XyFt7dU4-T-kavWVLwdwOQiY536s1iz",
-    "image": "https://salxco.com/wp-content/uploads/2025/05/BB-SAL-650x650.jpg"
-  },
-  {
     "id": "794",
     "title": "2022 – LYFT",
     "href": "https://www.lyft.com/blog/posts/lyft-doja-cat-masquerade-birthday-party",
     "image": "https://salxco.com/wp-content/uploads/2025/04/2022-LYFT-1-650x650.jpg"
-  },
-  {
-    "id": "1160",
-    "title": "TW_MC",
-    "href": "https://variety.com/2020/music/news/weeknd-donates-1-million-coronavirus-relief-1234693172/",
-    "image": "https://salxco.com/wp-content/uploads/2025/05/TW_MC-650x650.jpg"
-  },
-  {
-    "id": "795",
-    "title": "2022 – LIQUID DEATH",
-    "href": "https://x.com/DojaNews/status/1584584958525329408",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2022-LIQUID-DEATH-1-650x650.jpg"
   },
   {
     "id": "797",
@@ -685,12 +577,6 @@ export const partnershipItems: PartnershipItem[] = [
     "image": "https://salxco.com/wp-content/uploads/2025/04/2022-DOLBY-ATMOS-1-650x650.jpg"
   },
   {
-    "id": "801",
-    "title": "2022 – CANADA DRY",
-    "href": "https://www.billboard.com/music/rb-hip-hop/bts-with-french-montana-big-comfy-1235056363/",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2022-CANADA-DRY-1-650x650.jpg"
-  },
-  {
     "id": "802",
     "title": "2022 – BMW",
     "href": "https://officemagazine.net/doja-cat-and-i-rode-coachella-bmw-wrapped-her-face",
@@ -707,12 +593,6 @@ export const partnershipItems: PartnershipItem[] = [
     "title": "2021 – PEPSI",
     "href": "https://www.rollingstone.com/product-recommendations/lifestyle/doja-cat-pepsi-commercial-grease-1223027/",
     "image": "https://salxco.com/wp-content/uploads/2025/04/2021-PEPSI-1-650x650.jpg"
-  },
-  {
-    "id": "1156",
-    "title": "SOW – TW",
-    "href": "https://schoolonwheels.org/abel-the-weeknd-tesfaye-provides-laptops-tutoring-mentorship-opportunities-for-1000-students-in-la-experiencing-homelessness-in-partnership-with-school-on-wheels/",
-    "image": "https://salxco.com/wp-content/uploads/2025/05/SOW-TW-650x650.jpg"
   },
   {
     "id": "806",
@@ -773,12 +653,6 @@ export const partnershipItems: PartnershipItem[] = [
     "title": "2020 – BAPE",
     "href": "https://www.papermag.com/weeknd-bape-capsule",
     "image": "https://salxco.com/wp-content/uploads/2025/04/2020-BAPE-650x650.jpg"
-  },
-  {
-    "id": "815",
-    "title": "2020 – BEATS",
-    "href": "https://salxco.com/2020-beats-2/",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2020-BEATS-1-650x650.jpg"
   },
   {
     "id": "1157",
