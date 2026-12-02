@@ -7,6 +7,30 @@ export type PartnershipItem = {
 
 export const partnershipItems: PartnershipItem[] = [
   {
+    "id": "dropbox-doe-boy-apple",
+    "title": "Doe Boy x Apple",
+    "href": "https://hiphopsince1987.com/2024/music/doe-boy-way-too-long-scores-major-new-apple-commercial/",
+    "image": "/partnerships/doe-boy-x-apple.png"
+  },
+  {
+    "id": "dropbox-french-montana-canada-dry",
+    "title": "French Montana x Canada Dry",
+    "href": "https://www.billboard.com/music/rb-hip-hop/bts-with-french-montana-big-comfy-1235056363/",
+    "image": "/partnerships/french-montana-x-canada-dry.jpg"
+  },
+  {
+    "id": "dropbox-metro-boomin-gta-vi-album",
+    "title": "Metro Boomin — GTA VI: The Album",
+    "href": "https://www.rockstargames.com/newswire/article/7599a881942544/announcing-grand-theft-auto-vi-the-album-coming-november-19",
+    "image": "/partnerships/metro-boomin-gta-vi-album.jpg"
+  },
+  {
+    "id": "dropbox-metro-boomin-spider-verse-album",
+    "title": "Metro Boomin — Spider-Man: Across the Spider-Verse",
+    "href": "https://www.republicrecords.com/collections/hip-hop-gift-guide/products/metro-boomin-presents-spider-man%E2%84%A2-across-the-spider-verse-soundtrack-from-inspired-by-the-motion-picture-lenticular-cd",
+    "image": "/partnerships/metro-boomin-spider-verse-album.jpg"
+  },
+  {
     "id": "dropbox-brandy-christmas-everyday",
     "title": "Brandy — Christmas Everyday",
     "href": "https://www.shop.mylifetime.com/movies/christmas-everyday-married-and-bright",
@@ -614,9 +638,9 @@ export const partnershipItems: PartnershipItem[] = [
   },
   {
     "id": "812",
-    "title": "2020 – POSTMATES",
+    "title": "The Weeknd x Postmates",
     "href": "https://www.uber.com/blog/a-special-receipt-the-weeknd/",
-    "image": "https://salxco.com/wp-content/uploads/2025/04/2020-POSTMATES-1-650x650.jpg"
+    "image": "/partnerships/the-weeknd-x-postmates.jpg"
   },
   {
     "id": "813",
